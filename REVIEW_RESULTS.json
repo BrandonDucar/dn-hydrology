@@ -1,0 +1,36 @@
+{
+  "schema": "dreamnet.hydrology-extracted-review.v1",
+  "testsPassed": 36,
+  "testsFailed": 0,
+  "node": "v26.7.0",
+  "zod": "3.25.76",
+  "tsx": "4.20.6",
+  "dependencySource": "EXISTING_ANCESTOR_NODE_MODULES_NOT_FRESH_INSTALL",
+  "testCommand": [
+    "node",
+    "--import",
+    "tsx",
+    "--test",
+    "--test-reporter=tap",
+    "packages/knowledge-compiler/tests/git-hydrology-integrity.test.mjs",
+    "packages/knowledge-compiler/tests/hydrology-derived-records.test.mjs",
+    "packages/knowledge-compiler/tests/portable-model-files.test.mjs",
+    "packages/knowledge-compiler/tests/work-evidence.test.mjs"
+  ],
+  "testLogSha256": "7f2c7580c1829e8ba7d66683c7cfc0c32fef5e57c71c15dcbde1d9a9c3f09bb6",
+  "demo": {
+    "example": "SYNTHETIC_IN_MEMORY_ONLY",
+    "status": "REPORTED_UNVERIFIED",
+    "layer": "GIT_LAKES",
+    "byteLength": 2754,
+    "recordDigest": "59fc46d099057039bbb03a8f98550eb00281d8a8f4c0e9089f681a7d6bf15b8d",
+    "authorityGranted": false,
+    "executionAllowed": false,
+    "remoteDelivered": false
+  },
+  "authorityGranted": false,
+  "deployed": false,
+  "modelCalls": 0,
+  "providerCalls": 0,
+  "teachingApiUsed": false
+}

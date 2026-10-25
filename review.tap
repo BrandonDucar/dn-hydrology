@@ -1,0 +1,234 @@
+TAP version 13
+# (node:23488) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+# (Use `node --trace-deprecation ...` to show where the warning was created)
+# Subtest: record byte budget measures the entire emitted canonical artifact, including byteLength
+ok 1 - record byte budget measures the entire emitted canonical artifact, including byteLength
+  ---
+  duration_ms: 9.714
+  type: 'test'
+  ...
+# Subtest: a resealed record cannot introduce execution authority or undeclared fields
+ok 2 - a resealed record cannot introduce execution authority or undeclared fields
+  ---
+  duration_ms: 2.2082
+  type: 'test'
+  ...
+# Subtest: expired records and acknowledgments preceding compilation are not current circulation
+ok 3 - expired records and acknowledgments preceding compilation are not current circulation
+  ---
+  duration_ms: 1.7437
+  type: 'test'
+  ...
+# Subtest: malformed hidden values and serialization hooks are rejected without executing them
+ok 4 - malformed hidden values and serialization hooks are rejected without executing them
+  ---
+  duration_ms: 0.3475
+  type: 'test'
+  ...
+# Subtest: truthy host responses do not authenticate acceptance and verifier errors fail closed
+ok 5 - truthy host responses do not authenticate acceptance and verifier errors fail closed
+  ---
+  duration_ms: 2.0822
+  type: 'test'
+  ...
+# Subtest: private retained files are not mislabeled as a Git commit or an external object-store upload
+ok 6 - private retained files are not mislabeled as a Git commit or an external object-store upload
+  ---
+  duration_ms: 0.6688
+  type: 'test'
+  ...
+# (node:17200) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+# (Use `node --trace-deprecation ...` to show where the warning was created)
+# Subtest: valid derived record can be acknowledged with an ACTIVE parent
+ok 7 - valid derived record can be acknowledged with an ACTIVE parent
+  ---
+  duration_ms: 14.2215
+  type: 'test'
+  ...
+# Subtest: valid derived record can be indexed in a manifest with an ACTIVE parent
+ok 8 - valid derived record can be indexed in a manifest with an ACTIVE parent
+  ---
+  duration_ms: 4.0135
+  type: 'test'
+  ...
+# Subtest: acknowledgment still rejects missing, revoked, quarantined or substituted parents
+ok 9 - acknowledgment still rejects missing, revoked, quarantined or substituted parents
+  ---
+  duration_ms: 7.8359
+  type: 'test'
+  ...
+# Subtest: revocation during acknowledgment verification blocks the final sealed record
+ok 10 - revocation during acknowledgment verification blocks the final sealed record
+  ---
+  duration_ms: 5.5457
+  type: 'test'
+  ...
+# Subtest: manifest inclusion still rejects missing or revoked parent controls
+ok 11 - manifest inclusion still rejects missing or revoked parent controls
+  ---
+  duration_ms: 3.4091
+  type: 'test'
+  ...
+# Subtest: derived records circulate through portable storage, pool index, and reopened readback
+ok 12 - derived records circulate through portable storage, pool index, and reopened readback
+  ---
+  duration_ms: 1435.0132
+  type: 'test'
+  ...
+# Subtest: portable batch preflight rejects revoked parents before any record or index writes
+ok 13 - portable batch preflight rejects revoked parents before any record or index writes
+  ---
+  duration_ms: 560.8234
+  type: 'test'
+  ...
+# Subtest: portable batch preflight rejects missing-resolver parents before any record or index writes
+ok 14 - portable batch preflight rejects missing-resolver parents before any record or index writes
+  ---
+  duration_ms: 564.757
+  type: 'test'
+  ...
+# (node:45004) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+# (Use `node --trace-deprecation ...` to show where the warning was created)
+# Subtest: model file is streamed into existing CAS/index and same bytes deduplicate without a second copy
+ok 15 - model file is streamed into existing CAS/index and same bytes deduplicate without a second copy
+  ---
+  duration_ms: 665.7525
+  type: 'test'
+  ...
+# Subtest: wrong size, digest or unbounded input cannot create a pinned object
+ok 16 - wrong size, digest or unbounded input cannot create a pinned object
+  ---
+  duration_ms: 551.9174
+  type: 'test'
+  ...
+# Subtest: hardlinks are not write isolation: changed bytes fail later verification
+ok 17 - hardlinks are not write isolation: changed bytes fail later verification
+  ---
+  duration_ms: 727.6805
+  type: 'test'
+  ...
+# Subtest: an independently replaced CAS file is rehashed and cannot masquerade as the verified source inode
+ok 18 - an independently replaced CAS file is rehashed and cannot masquerade as the verified source inode
+  ---
+  duration_ms: 611.6183
+  type: 'test'
+  ...
+# (node:24932) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+# (Use `node --trace-deprecation ...` to show where the warning was created)
+# Subtest: shared evidence and a host-scoped review verify without granting execution authority
+ok 19 - shared evidence and a host-scoped review verify without granting execution authority
+  ---
+  duration_ms: 6.1736
+  type: 'test'
+  ...
+# Subtest: old review is blocked after tenantId changes
+ok 20 - old review is blocked after tenantId changes
+  ---
+  duration_ms: 2.9106
+  type: 'test'
+  ...
+# Subtest: old review is blocked after missionId changes
+ok 21 - old review is blocked after missionId changes
+  ---
+  duration_ms: 1.7332
+  type: 'test'
+  ...
+# Subtest: old review is blocked after taskId changes
+ok 22 - old review is blocked after taskId changes
+  ---
+  duration_ms: 1.3124
+  type: 'test'
+  ...
+# Subtest: old review is blocked after producerId changes
+ok 23 - old review is blocked after producerId changes
+  ---
+  duration_ms: 2.5696
+  type: 'test'
+  ...
+# Subtest: old review is blocked after capability changes
+ok 24 - old review is blocked after capability changes
+  ---
+  duration_ms: 0.9817
+  type: 'test'
+  ...
+# Subtest: old review is blocked after sourceDigest changes
+ok 25 - old review is blocked after sourceDigest changes
+  ---
+  duration_ms: 0.742
+  type: 'test'
+  ...
+# Subtest: old review is blocked after artifactDigest changes
+ok 26 - old review is blocked after artifactDigest changes
+  ---
+  duration_ms: 0.5938
+  type: 'test'
+  ...
+# Subtest: old review is blocked after requirementsDigest changes
+ok 27 - old review is blocked after requirementsDigest changes
+  ---
+  duration_ms: 0.6762
+  type: 'test'
+  ...
+# Subtest: old review is blocked after policyDigest changes
+ok 28 - old review is blocked after policyDigest changes
+  ---
+  duration_ms: 0.8312
+  type: 'test'
+  ...
+# Subtest: old review is blocked after rightsDigest changes
+ok 29 - old review is blocked after rightsDigest changes
+  ---
+  duration_ms: 0.6595
+  type: 'test'
+  ...
+# Subtest: old review is blocked after recipientId changes
+ok 30 - old review is blocked after recipientId changes
+  ---
+  duration_ms: 0.7294
+  type: 'test'
+  ...
+# Subtest: old review is blocked after expiresAt changes
+ok 31 - old review is blocked after expiresAt changes
+  ---
+  duration_ms: 0.981
+  type: 'test'
+  ...
+# Subtest: independent reviewer scope, expiry, decision and self-review are enforced
+ok 32 - independent reviewer scope, expiry, decision and self-review are enforced
+  ---
+  duration_ms: 2.0208
+  type: 'test'
+  ...
+# Subtest: revocation of a grandparent blocks the derived summary; missing resolver fails closed
+ok 33 - revocation of a grandparent blocks the derived summary; missing resolver fails closed
+  ---
+  duration_ms: 2.5985
+  type: 'test'
+  ...
+# Subtest: wrong-tenant, substituted, expired and malformed ancestor controls fail closed
+ok 34 - wrong-tenant, substituted, expired and malformed ancestor controls fail closed
+  ---
+  duration_ms: 3.5495
+  type: 'test'
+  ...
+# Subtest: tampered hashes, authority escalation and unknown fields are rejected
+ok 35 - tampered hashes, authority escalation and unknown fields are rejected
+  ---
+  duration_ms: 2.4296
+  type: 'test'
+  ...
+# Subtest: proof summary excludes tenant, recipient, producer, task and private source bytes
+ok 36 - proof summary excludes tenant, recipient, producer, task and private source bytes
+  ---
+  duration_ms: 2.7127
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3224.7544

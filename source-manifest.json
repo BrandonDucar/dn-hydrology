@@ -1,0 +1,93 @@
+{
+  "schema": "dreamnet.hydrology-source-export.v1",
+  "sourceHead": "ed6803e381247694937964b2592fa50ffd498dfc",
+  "sourceSnapshotIncludesUncommittedFiles": true,
+  "version": "0.1.0-review.20261024",
+  "authorityGranted": false,
+  "files": [
+    {
+      "path": "packages/knowledge-compiler/src/engine/GitHydrologyCompiler.mjs",
+      "originalPath": "packages/knowledge-compiler/src/engine/GitHydrologyCompiler.mjs",
+      "sha256": "27945ce83cd7a8af49b7600f34d900ea2c80506e459bc30766722eb4d103df1a",
+      "byteLength": 25562
+    },
+    {
+      "path": "packages/knowledge-compiler/src/engine/PortableExternalLake.mjs",
+      "originalPath": "packages/knowledge-compiler/src/engine/PortableExternalLake.mjs",
+      "sha256": "042c005d53f4718a46d01c44dc21b18f2fc4ab88e679f02bee367fdf68962581",
+      "byteLength": 27609
+    },
+    {
+      "path": "packages/knowledge-compiler/src/engine/WorkEvidence.mjs",
+      "originalPath": "packages/knowledge-compiler/src/engine/WorkEvidence.mjs",
+      "sha256": "760916a0b43cb46d27af3218a6dddc34711cf3ff9a82d1018ef6411fc13fea77",
+      "byteLength": 5463
+    },
+    {
+      "path": "packages/knowledge-compiler/src/adapters/SourceAdapter.ts",
+      "originalPath": "packages/knowledge-compiler/src/adapters/SourceAdapter.ts",
+      "sha256": "0a7dc09dc2e13ed49598796aa851060b3ee07be1a573964161e903007c3b5c70",
+      "byteLength": 7605
+    },
+    {
+      "path": "packages/knowledge-compiler/src/contracts/KnowledgeClasses.ts",
+      "originalPath": "packages/knowledge-compiler/src/contracts/KnowledgeClasses.ts",
+      "sha256": "5e7c07d286c6596e807a35d1a3177131609f2699bee62a876f401a71252d0fee",
+      "byteLength": 2667
+    },
+    {
+      "path": "packages/public-repo-mesh/src/types.js",
+      "originalPath": "packages/public-repo-mesh/src/types.js",
+      "sha256": "7aaa6a9bcc71eeb7ba42b65e2cb109198544daf939c42c5cb180b14b0d5447ee",
+      "byteLength": 5534
+    },
+    {
+      "path": "packages/knowledge-compiler/tests/git-hydrology-integrity.test.mjs",
+      "originalPath": "packages/knowledge-compiler/tests/git-hydrology-integrity.test.mjs",
+      "sha256": "ee4bdccc8ba2e85f1d43d9b6b5b79689e4d3fda4dcde91d2b603150a8f23fa47",
+      "byteLength": 3500
+    },
+    {
+      "path": "packages/knowledge-compiler/tests/hydrology-derived-records.test.mjs",
+      "originalPath": "packages/knowledge-compiler/tests/hydrology-derived-records.test.mjs",
+      "sha256": "8dda70d48cf4e22519b800eac49d1d4ca645a876a9b46ff15ed4c4cc05253e26",
+      "byteLength": 6462
+    },
+    {
+      "path": "packages/knowledge-compiler/tests/portable-model-files.test.mjs",
+      "originalPath": "packages/knowledge-compiler/tests/portable-model-files.test.mjs",
+      "sha256": "d9e2b16f508550eaf549c95c2314a8d51e8420c900ee4082840ff71bbdda46cf",
+      "byteLength": 3030
+    },
+    {
+      "path": "packages/knowledge-compiler/tests/work-evidence.test.mjs",
+      "originalPath": "packages/knowledge-compiler/tests/work-evidence.test.mjs",
+      "sha256": "06f0085909568daf6e6889c1a2d3956d6199699b196014ec1d58841a371bfff6",
+      "byteLength": 5593
+    },
+    {
+      "path": "README.md",
+      "originalPath": "docs/hydrology/README.md",
+      "sha256": "78fd25215a522904ffd4c077a08c869ab250ae2d082e0a0f6c9355cee21ca74b",
+      "byteLength": 5039
+    },
+    {
+      "path": "package.json",
+      "originalPath": "docs/hydrology/review-package.json",
+      "sha256": "0dcbb7c030fc67a19ae51d46bd247a894c6dbc97b8bc3e0a44ca14410fb6beba",
+      "byteLength": 746
+    },
+    {
+      "path": "examples/inspect-record.mjs",
+      "originalPath": "docs/hydrology/inspect-record.mjs",
+      "sha256": "e896857e43310d9409eb8cebbc94b5910f3f184d54ba45ce829529055c2569cb",
+      "byteLength": 1346
+    },
+    {
+      "path": "LICENSE",
+      "originalPath": "LICENSE",
+      "sha256": "0d0d908a76dfb47d671ff737d533e235d3dde222455d8a099db9298833c32f8a",
+      "byteLength": 11343
+    }
+  ]
+}

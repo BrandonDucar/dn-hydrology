@@ -1,0 +1,15 @@
+{
+  "name": "dn-hydrology",
+  "version": "0.1.0-review.20261024",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Bounded GitLake records, GitRiver circulation and portable evidence storage extracted for review",
+  "engines": { "node": ">=26.7.0" },
+  "scripts": {
+    "test": "node --import tsx --test packages/knowledge-compiler/tests/git-hydrology-integrity.test.mjs packages/knowledge-compiler/tests/hydrology-derived-records.test.mjs packages/knowledge-compiler/tests/portable-model-files.test.mjs packages/knowledge-compiler/tests/work-evidence.test.mjs",
+    "demo": "node --import tsx examples/inspect-record.mjs"
+  },
+  "dependencies": { "zod": "3.25.76" },
+  "devDependencies": { "tsx": "4.20.6" }
+}
